@@ -1,0 +1,15 @@
+# /.gemini/commands/clickbait.toml
+
+# 명령어 이름입니다. 이 이름을 입력하여 명령어를 실행합니다.
+name = "clickbait"
+
+# 명령어가 무엇을 하는지 간략하게 설명합니다.
+description = "Generates a clickbait title in Korean based on the provided text."
+
+# 모델로 전송될 프롬프트입니다.
+# "{{.input}}" 플레이스홀더는 명령어 실행 시 제공하는 텍스트로 대체됩니다.
+prompt = "다음 텍스트의 핵심 내용을 파악해서, 사람들이 궁금해하고 클릭하고 싶어 미치겠는 자극적인 어그로성 제목을 한국어로 5개 만들어줘. 그냥 내용을 요약하는게 아니라, 일부러 과장하고 더 자극적으로 만들어야 해. {{.input}}"
+
+# 명령어 사용법 예시입니다.
+# 이 내용은 명령어의 도움말 텍스트에 표시됩니다.
+usage = "gemini clickbait <text>"
