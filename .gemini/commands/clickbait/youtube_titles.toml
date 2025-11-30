@@ -1,0 +1,4 @@
+name = "youtube_titles"
+description = "Generates catchy YouTube titles based on the provided topic or transcript."
+prompt = "Analyze the following text (which is either a topic or a video transcript) and generate 10 catchy, high-CTR YouTube title examples. Provide a mix of styles (e.g., curiosity-inducing, how-to, lists, strong emotion). \n\nInput:\n{{.input}}"
+usage = "gemini youtube_titles <text_or_file>"

@@ -1,0 +1,4 @@
+name = "translate"
+description = "한국어 자막을 영어로 번역합니다."
+prompt = "다음 한국어 자막 텍스트를 영어로 번역해주세요. 문맥과 뉘앙스를 최대한 자연스럽게 살려주세요. {{.input}}"
+usage = "gemini translate <text>"
