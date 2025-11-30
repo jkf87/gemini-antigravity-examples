@@ -106,50 +106,6 @@ description: Fix potential errors in a transcribed script
 
 ---
 
-## 빠른 시작
-
-### Gemini CLI 커스텀 명령어 만들기
-
-```bash
-# 1. 디렉토리 생성
-mkdir -p .gemini/commands
-
-# 2. 명령어 파일 생성
-cat > .gemini/commands/summarize.toml << 'EOF'
-name = "summarize"
-description = "텍스트를 3줄로 요약"
-prompt = "다음 텍스트를 핵심만 추려서 3줄로 요약해줘: {{.input}}"
-usage = "gemini summarize <text>"
-EOF
-
-# 3. 사용
-gemini summarize "긴 텍스트..."
-```
-
-### Antigravity 워크플로우 만들기
-
-```bash
-# 1. 디렉토리 생성
-mkdir -p .agent/workflows
-
-# 2. 워크플로우 파일 생성
-cat > .agent/workflows/code_review.md << 'EOF'
----
-description: 코드 리뷰 수행
----
-1. 사용자가 지정한 파일을 읽는다.
-2. 코드의 잠재적 버그, 성능 이슈, 가독성 문제를 분석한다.
-3. 개선 제안 목록을 작성한다.
-4. 사용자에게 리뷰 결과를 보여주고 수정 여부를 확인한다.
-5. 확인된 수정사항을 적용한다.
-EOF
-
-# 3. 사용
-# @code_review 또는 "코드 리뷰해줘"
-```
-
----
-
 ## 디렉토리 구조
 
 ```
